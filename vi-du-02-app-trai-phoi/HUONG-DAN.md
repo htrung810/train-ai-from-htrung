@@ -1,6 +1,6 @@
 # Trải Phôi: hướng dẫn sử dụng
 
-App chạy trên Windows 10/11, không cần cài đặt và không cần mạng. Giải nén `TraiPhoi.zip` rồi bấm đúp `TraiPhoi.exe` trong thư mục `TraiPhoi`. Đừng chép riêng file exe. File zip nặng 138 MB nên không để trong repo này.
+App chạy trên Windows 10/11, không cần cài đặt và không cần mạng. Tải [TraiPhoi.zip trên Google Drive](https://drive.google.com/file/d/1MwvfnHnqnkJZaBRWgNFMUmRcg7EN0lDE/view?usp=sharing) (138 MB), giải nén rồi bấm đúp `TraiPhoi.exe` trong thư mục `TraiPhoi`. Đừng chép riêng file exe.
 
 Windows có thể hiện cảnh báo SmartScreen vì app dùng nội bộ, chưa có chữ ký số.
 
