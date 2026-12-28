@@ -1,0 +1,5 @@
+# Mã nguồn, đề bài, bản nháp và app đóng gói: giữ trên máy, không đưa lên git
+_luu-tru-khong-up/
+.venv/
+__pycache__/
+*.exe

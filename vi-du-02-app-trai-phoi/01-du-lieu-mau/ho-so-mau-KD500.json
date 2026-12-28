@@ -1,0 +1,143 @@
+{
+ "phien_ban": 1,
+ "khung_ten": {
+  "cong_ty": "",
+  "nguoi_ve": "",
+  "nguoi_duyet": "",
+  "san_pham": "KD500",
+  "dung_sai": ""
+ },
+ "vat_lieu": [
+  {
+   "ten": "Inox 304",
+   "rho": 7.93,
+   "Rm": null,
+   "tau": null
+  }
+ ],
+ "k": [
+  {
+   "vat_lieu": "Inox 304",
+   "T": 1.0,
+   "cach": "K",
+   "gia_tri": 0.44,
+   "R": null,
+   "ghi": "số giả định của ví dụ 1, chưa chấn thử"
+  },
+  {
+   "vat_lieu": "Inox 304",
+   "T": 1.5,
+   "cach": "K",
+   "gia_tri": 0.44,
+   "R": null,
+   "ghi": "số giả định của ví dụ 1, chưa chấn thử"
+  }
+ ],
+ "tam": [
+  {
+   "vat_lieu": "Inox 304",
+   "T": 1.0,
+   "dai": 2438,
+   "rong": 1219
+  },
+  {
+   "vat_lieu": "Inox 304",
+   "T": 1.5,
+   "dai": 2438,
+   "rong": 1219
+  }
+ ],
+ "xep": {
+  "khe": 8,
+  "le": 10,
+  "so_bo": 1
+ },
+ "laser": {
+  "dai": null,
+  "rong": null,
+  "T_max": null,
+  "lo_min": null,
+  "cau_min": null
+ },
+ "may_chan": {
+  "dai_max": null,
+  "luc_max": null,
+  "lo_cach": null,
+  "coi": []
+ },
+ "may_dot": {
+  "bat": false,
+  "luc_max": null,
+  "T_max": null,
+  "sai": 0.05,
+  "khuon": []
+ },
+ "dxf": {
+  "phien_ban": "R2010",
+  "duong_chan": true,
+  "khac_ma": true,
+  "cao_chu": 6.0,
+  "sai_cung": 0.01,
+  "lop": {
+   "CAT": [
+    "CAT",
+    7
+   ],
+   "DOT": [
+    "DOT",
+    4
+   ],
+   "CHAN_LEN": [
+    "CHAN_LEN",
+    3
+   ],
+   "CHAN_XUONG": [
+    "CHAN_XUONG",
+    1
+   ],
+   "KHAC_MA": [
+    "KHAC_MA",
+    5
+   ],
+   "CHO_XAC_NHAN": [
+    "CHO_XAC_NHAN",
+    30
+   ],
+   "KICH_THUOC": [
+    "KICH_THUOC",
+    150
+   ],
+   "GHI_CHU": [
+    "GHI_CHU",
+    8
+   ],
+   "KHUNG_TEN": [
+    "KHUNG_TEN",
+    7
+   ]
+  }
+ },
+ "tu_khoa_mua": [
+  "kính",
+  "bản lề",
+  "tay nắm",
+  "ốc",
+  "vít",
+  "bu lông",
+  "đai ốc",
+  "long đen",
+  "quạt",
+  "động cơ",
+  "chân tăng",
+  "bánh xe",
+  "gioăng",
+  "glass",
+  "hinge",
+  "screw",
+  "bolt",
+  "nut",
+  "washer",
+  "fan",
+  "motor"
+ ]
+}
